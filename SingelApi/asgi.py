@@ -13,6 +13,8 @@ import django
 # from django.core.asgi import get_asgi_application
 from channels.routing import get_default_application
 
+import utils.transport
+import utils.session
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'SingelApi.settings')
 
 django.setup()
